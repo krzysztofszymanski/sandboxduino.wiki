@@ -7,7 +7,5 @@ Arduino:
 http://amzn.to/1g4FAm1
 
 Ultrasound sensor:
-http://amzn.to/1g4GaAc
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ss&ref=ss_til&ad_type=product_link&tracking_id=krzbuilds-20&marketplace=amazon&region=US&placement=B00E0NXTJW&asins=B00E0NXTJW&linkId=BYELYNDGRS4RA5GU&show_border=true&link_opens_in_new_window=true">
-</iframe>
+<a href="http://www.amazon.com/gp/product/B00E0NXTJW/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00E0NXTJW&linkCode=as2&tag=krzbuilds-20&linkId=TL27YPOQYJTVRZES">SunFounder 2 pcs Ultrasonic Module HC-SR04 Distance Sensor for Arduino UNO MEGA R3 Mega2560 Duemilanove Nano Robot XBee ZigBee</a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=krzbuilds-20&l=as2&o=1&a=B00E0NXTJW" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
 
