@@ -16,3 +16,10 @@ Ultrasound sensor:
 Libraries for motor shield and ultrasonic sensor can be found here:
 
 https://github.com/krzysztofszymanski/sandboxduino/tree/master/libraries
+
+you can also clone the whole project and get it in libraries directory.
+
+
+Robot source code:
+
+https://github.com/krzysztofszymanski/sandboxduino/blob/master/autonomous-robot/robot/robot.ino
