@@ -23,3 +23,7 @@ you can also clone the whole project and get it in libraries directory.
 Robot source code:
 
 https://github.com/krzysztofszymanski/sandboxduino/blob/master/autonomous-robot/robot/robot.ino
+
+Build video:
+
+https://www.youtube.com/watch?v=qArvu6MVNzk
