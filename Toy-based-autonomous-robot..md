@@ -12,3 +12,7 @@ SainSmart motor shield:
 Ultrasound sensor:
 <a href="http://www.amazon.com/gp/product/B00E0NXTJW/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00E0NXTJW&linkCode=as2&tag=krzbuilds-20&linkId=TL27YPOQYJTVRZES">SunFounder 2 pcs Ultrasonic Module HC-SR04 Distance Sensor for Arduino UNO MEGA R3 Mega2560 Duemilanove Nano Robot XBee ZigBee</a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=krzbuilds-20&l=as2&o=1&a=B00E0NXTJW" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
 
+
+Libraries for motor shield and ultrasonic sensor can be found here:
+
+https://github.com/krzysztofszymanski/sandboxduino/tree/master/libraries
